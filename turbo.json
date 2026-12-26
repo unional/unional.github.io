@@ -2,6 +2,7 @@
 	"$schema": "https://turborepo.com/schema.json",
 	"tasks": {
 		"build": {
+			"env": ["SITE_BASE"],
 			"dependsOn": ["^build"],
 			"outputs": ["dist/**", "lib/**"]
 		},
