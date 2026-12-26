@@ -3,6 +3,7 @@ import { defineConfig } from 'astro/config'
 
 // https://astro.build/config
 export default defineConfig({
+	base: process.env.SITE_BASE,
 	// posts that moved out of architecture/ when categories were split up.
 	// keep these forever; the old URLs have been linked to since 2021.
 	redirects: {
