@@ -12,8 +12,10 @@ jobs:
       node-version: "[22]"
 
   docs:
-    uses: unional/.github/.github/workflows/pnpm-docs.yml@main
+    uses: repobuddy/.github/.github/workflows/pnpm-pages-deploy.yml@v2
     needs: code
     secrets: inherit
     with:
       publish-dir: ./website/dist
+      build-command: pnpm build && pnpm build:doc
+      node-version: 26
